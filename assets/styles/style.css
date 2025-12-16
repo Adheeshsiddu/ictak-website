@@ -1,0 +1,109 @@
+body{
+    background-image: url('../images/bgi.jpg');
+    background-size: cover;
+}
+
+header{
+    background-color: black;
+    
+}
+#logo{
+    margin-left: 30px;
+    margin-top: 15px;
+    margin-bottom: 15px;;
+}
+nav{
+    float: right;
+    margin-top: 30px;
+    margin-right: 15px;
+
+}
+.navigation a{color: aliceblue;
+  border:1px solid aliceblue;
+  text-decoration: none;
+  margin: 10px;
+  font-size: large;
+  padding: 10px;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+} 
+.navigation a:hover{
+    background-color: teal;
+    color: black;
+}
+div{
+    margin-top: 80px;
+}
+.side{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: white;
+    margin: 100px;
+    width: 50%;
+    float: left;
+}
+.side h3{
+margin-bottom: 15px;
+}
+.side li{
+list-style-type: disc;
+padding: 10px;
+}
+
+/* form syling */
+
+.mylogin{
+    border: 1px solid red;
+    margin-top:60px;
+    margin-right:20px;
+    background-color: white;
+    padding:30px;
+    height:8cm;
+    float: right;
+    width:15%;
+}
+.mylogin h2{
+    text-align: center;
+
+}
+#logg{
+    background-color: dodgerblue;
+    color: white;
+    width: 100%;
+    height: 2.5em; ;
+}
+
+.container{
+    margin-top: 450px;
+    margin-left: 60px;
+}
+.p-block a{
+    text-decoration: none;
+    color: red;
+}
+.p-block{
+    border: 3px solid white;
+    border-radius: 10px;
+    padding: 1.5%;
+    width: 20%;
+    height: 6cm;
+    float: left;
+    background-color: rgba(255, 255, 255, 0.888);
+    margin-left: 6px;
+}
+.p-block h4{
+    text-align: center;
+}
+.p-block p{
+    text-align: justify;
+
+}
+
+/* footer design */
+footer{
+    color: white;
+    background-color: black;
+    text-align: center;
+    margin-top: 60%;
+    height: 0.7cm;
+    padding-top: 1px;
+    padding-bottom: 20px;
+}
